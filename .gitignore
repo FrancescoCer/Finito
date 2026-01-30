@@ -1,0 +1,34 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+*.pyc
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts
+*.o
+*.so
+build/
+dist/
+*.egg-info/
+
+# File generati da esecuzione test
+distNN_*
+idNN_*
+
+# Altri file temporanei
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# Backup
+*.bak
+*_OLD.md
+README_OLD.md
